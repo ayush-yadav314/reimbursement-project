@@ -6,3 +6,4 @@ matplotlib
 ipywidgets
 python-dotenv
 streamlit
+altair
