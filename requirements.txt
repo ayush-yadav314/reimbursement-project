@@ -1,0 +1,8 @@
+google-genai
+pydantic
+pandas
+numpy
+matplotlib
+ipywidgets
+python-dotenv
+streamlit
